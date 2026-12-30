@@ -1,11 +1,8 @@
-# Jibay-6
-Introducing Jibay 6 - Our most powerful and smartest model
-
-( This model is not open-weight and open-source, and this is only an introduction. The model is available at https://platform.jibay.ir/. )
+( This model is not open-weight and open-source, and this is only an introduction. The model is available at https://platform.jibay.ir/. ) 
 
 # Introducing Jibay 6; Our most powerful and smartest model.
 
-December 2026
+December 2026 - January 2027
 
 It is with great pride and pleasure that we officially introduce Jibay 6 to our esteemed community of users, developers, researchers and everyone passionate about artificial intelligence. Jibay 6 is a more powerful, smarter and more capable model that has reached an entirely new level in working with tools and in advanced coding. It is the result of the tireless efforts of the Jibay team and a careful reconsideration of our own quality standards, and we sincerely hope it will meet your expectations.
 
@@ -25,9 +22,9 @@ Jibay 6 is available to our valued developers through the API. Prices are per on
 
 | Reasoning Effort | Input | Output |
 |---|---|---|
-| minimal / low | 0.50$ | 1.50$ |
-| medium | 0.75$ | 1.75$ |
-| high / xhigh | 1.00$ | 2.00$ |
+| minimal / low | 1.50$ | 4.00$ |
+| medium | 2.25$ | 5.50$ |
+| high / xhigh | 3.00$ | 8.00$ |
 
 The model supports the reasoning effort levels minimal, low, medium, high, xhigh and max. Please note that the max level is not offered in the API or in the app. The chart below illustrates how the price changes across the different levels.
 
@@ -74,6 +71,8 @@ Jibay 6 is capable of more precise and professional analysis, and we regard it a
 Below we present the other scores of Jibay 6. These results were obtained with thinking enabled, at the max level and with tools enabled. At levels below max, for example xhigh, no tools were used in these benchmarks.
 
 A sincere apology: the scores of Jibay 5 and Jibay 5.1 reported for Terminal Bench 4 in our previous blog posts do not belong to that benchmark; they actually belonged to Terminal Bench 2.0. We apologize for this mistake.
+
+This HTML game was made by this model: https://jibay.ir/3D/00001.html
 
 ### GPQA Diamond
 
@@ -165,14 +164,6 @@ A sincere apology: the scores of Jibay 5 and Jibay 5.1 reported for Terminal Ben
 |---|---|
 | Jibay 6 max | 100% |
 | Jibay 5.1 | 85% |
-
-The chart below also shows the effect of the reasoning effort on the GPQA Diamond score.
-
-The chart below shows the effect of the reasoning effort on the Terminal Bench 4.1 score.
-
-The chart below shows the effect of the reasoning effort on the HLE Diamond score.
-
-The chart below compares top models across key benchmarks.
 
 ## Jibay 6 Is Available to Everyone
 
